@@ -3,7 +3,8 @@ Data Studio nabízí i pokročilé filtry nad daty. <br>
 Motivace: <br>
 * V jednom grafu potřebuji vyřadit konkrétní kampaně.
 * Chci zobrazit jenom reklamy obsahující slovo "auto". 
-* Chci rozlišit kontektové kampaně od obsahových. 
+* Chci rozlišit kontektové kampaně od obsahových.
+ 
 ------ <br>
 Filtry pracují až nad daty získanými z API (tedy Sklik posílá data všechny a až data studio jej filtruje). Je na to třeba myslet, pokud by celý objem dat měl přerůst limit 5 000, pak nastavením filtrů se nic nezmění. <br>
 Konektor pro logické sloupečky používá hodnotu false (Nepravda) a true (Pravda). Například rozlišení jestli je smazaná (isDeleted), jestli se jedná o kontextovou kampaň (context), nebo cílení na tablety (deviceTablet).
