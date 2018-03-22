@@ -1,11 +1,11 @@
 **Formátování hodnot**
-Každá dimenze i metrika (hodnota) má přednastavený formát. Je však možné toto formátování měnit.
+Každá dimenze i metrika (hodnota) má přednastavený formát. Je však možné toto formátování měnit.<br>
 ![](https://github.com/ChocoTUx/readmetester/blob/master/doc/hodnoty_01.JPG)<br>
-U hodnoty je vlevo od názvu v malém čtverečku zobrazen typ hodnoty (123 - číslo, ABC - text, ...). Pokud na tento typ kliknete, můžete zde změnit typ, popřípadě parametry s tímto typem spojené. <br>
-**Slučování dat pomocí dimenzí**
+U hodnoty je vlevo od názvu v malém čtverečku zobrazen typ hodnoty (123 - číslo, ABC - text, ...). Pokud na tento typ kliknete, můžete zde změnit typ, popřípadě parametry s tímto typem spojené. <br><br>
+**Slučování dat pomocí dimenzí**<br>
 Je třeba vědět, že pokud data studio dostane 3 řádky dat, ale jsou shodné ve všech dimenzích, pak je sloučí do jednoho řádku. Například si zobrazíte sloupeček url reklamy + prokliky (ale url bude u 4 reklam stejná), v ten okamžit se sloučí do jedné a prokliky se sečtou. 
-Tomuto chování lze zabránit přidáním dimenze, která jednotlivé řádky rozliší (id reklamy). Ale může se jednat o chtěné chování: necháme si sloučit všechny reklamy do jednoho sloupce a u hodnoty prokliku změním nastavení ze součtu na průměr. 
+Tomuto chování lze zabránit přidáním dimenze, která jednotlivé řádky rozliší (id reklamy). Ale může se jednat o chtěné chování: necháme si sloučit všechny reklamy do jednoho sloupce a u hodnoty prokliku změním nastavení ze součtu na průměr. <br><br>
 ![](https://github.com/ChocoTUx/readmetester/blob/master/doc/hodnoty_02.JPG)<br>
-Přes menu **Zdroj** -> **Spravovat přidané zdroje dat** se můžete dostat i na přehled všech hodnot, které jsou v konektoru dostupné. Je možné zde měnit jejich vlastnosti, nebo vytvářet nové hodnoty (vpravo **Přidat**).<br>
+Přes menu **Zdroj** -> **Spravovat přidané zdroje dat** se můžete dostat i na přehled všech hodnot, které jsou v konektoru dostupné. Je možné zde měnit jejich vlastnosti, nebo vytvářet nové hodnoty (vpravo **Přidat**).<br><br>
 ![](https://github.com/ChocoTUx/readmetester/blob/master/doc/hodnoty_03.JPG)<br>
 Vlastní hodnoty jsou založené na různé modifikaci již existujících hodnot. Můžete díky tomu kombinovat data (dělat poměry mezi dvěmi sloupci, posun řádů) nebo je zde možné i práce s textovými položky popřípadě nabízí různé podmínky. Pro více informací hledejte "data studio formulas".
