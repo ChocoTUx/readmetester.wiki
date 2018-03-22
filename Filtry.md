@@ -10,5 +10,6 @@ Filtry pracují až nad daty získanými z API (tedy Sklik posílá data všechn
 Konektor pro logické sloupečky používá hodnotu false (Nepravda) a true (Pravda). Například rozlišení jestli je smazaná (isDeleted), jestli se jedná o kontextovou kampaň (context), nebo cílení na tablety (deviceTablet).
 ![](https://github.com/ChocoTUx/readmetester/blob/master/doc/filtr_01.JPG)<br>
 _U každého grafu zvlášť lze nastavit filtr (filtry). Stačí jej definovat v pravém dolním menu._
+<br><br>
 ![](https://github.com/ChocoTUx/readmetester/blob/master/doc/filtr_02.JPG)<br>
 _Filtry lze spojovat do jednoho logického celku. Platí zde pravidla A, NEBO_
