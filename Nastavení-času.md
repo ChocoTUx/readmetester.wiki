@@ -1,10 +1,9 @@
-Nastavování časového období je klíčovou součástí přehledů. Data studio k tomu nabízí hned několik možností. <br>
-**Nastavení statického časového období**
+Nastavování časového období je klíčovou součástí přehledů. Data studio k tomu nabízí hned několik možností. <br><br>
+**Nastavení statického časového období** <br>
 ![](https://github.com/ChocoTUx/readmetester/blob/master/doc/datumy_01.JPG)
 V nastavení každého grafu je možné předdefinovat časových rozsah. Nastavení počátečního datumu po koncový datum. Je možné tedy u každého grafu mít jiné časové období. 
 ![](https://github.com/ChocoTUx/readmetester/blob/master/doc/hodnoty_02.JPG)<br>
-__Výběr konkrétního časového období__
-
+_Výběr konkrétního časového období_
 <br><br> 
 **Nastavení dynamického časového období**
 ![](https://github.com/ChocoTUx/readmetester/blob/master/doc/datumy_03.JPG)
