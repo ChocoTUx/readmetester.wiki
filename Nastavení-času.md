@@ -1,8 +1,8 @@
 Nastavování časového období je klíčovou součástí přehledů. Data studio k tomu nabízí hned několik možností. <br><br>
 **Nastavení statického časového období** <br>
 ![](https://github.com/ChocoTUx/readmetester/blob/master/doc/datumy_01.JPG)
-V nastavení každého grafu je možné předdefinovat časových rozsah. Nastavení počátečního datumu po koncový datum. Je možné tedy u každého grafu mít jiné časové období. 
-![](https://github.com/ChocoTUx/readmetester/blob/master/doc/hodnoty_02.JPG)<br>
+V nastavení každého grafu je možné předdefinovat časových rozsah. Nastavení počátečního datumu po koncový datum. Je možné tedy u každého grafu mít jiné časové období. <br>
+![](https://github.com/ChocoTUx/readmetester/blob/master/doc/datumy_02.JPG)<br>
 _Výběr konkrétního časového období_
 <br><br> 
 **Nastavení dynamického časového období**
@@ -11,8 +11,8 @@ Daleko zajímavější je možnost nastavení dynamického časového období. N
 Dynamické časové období naleznete na stejném místě nastavení jako statické datumy. V pravém horním rohu rozkliknete nabídku a změníte **Konkrétní datum** za vybraný časový rozsah. 
 <br><br>
 **Uživatelská volba data**
-![](https://github.com/ChocoTUx/readmetester/blob/master/doc/datumy_04.JPG)
-Doteď jsem ukazoval, jak lze nastavit datumy v nastavení jednotlivých grafů. Je však možné do přehledu přidat prvek, který bude měnit datumy až při prohlížení (může tak činit i uživatel, který má právo náhledu a nikoliv editace přehledu). <br>
-Pro tento nástroj platí dvě pravidla. Mění datum každého grafu, který vytvoříte po vložení tohoto nástroje a bez slučování (popíšeme dále), je možné do přehledu vložit pouze jednen nástroj (respektive, můžete jich tam vložit více, ale budou mít stejné chování). <br>
+![](https://github.com/ChocoTUx/readmetester/blob/master/doc/datumy_04.JPG)<br>
+Doteď jsem ukazoval, jak lze nastavit datumy v nastavení jednotlivých grafů. Je však možné do přehledu přidat prvek, který bude měnit datumy až při prohlížení (může tak činit i uživatel, který má právo náhledu a nikoliv editace přehledu). <br><br>
+Pro tento nástroj platí dvě pravidla. Mění datum každého grafu, který vytvoříte po vložení tohoto nástroje a bez slučování (popíšeme dále), je možné do přehledu vložit pouze jednen nástroj (respektive, můžete jich tam vložit více, ale budou mít stejné chování). <br><br>
 Je však možné nástroj na změnu datumu sloučit s vybranými grafy. Díky slučování lze do přehledu vložit mnohem více nástrojů na změnu času a hlavně jednoznačně určit, který nástroj bude patřit ke kterému grafu.<br>
 Postup: nejdříve označíte všechny grafy a nástroj na změnu času (podržením Ctrl). Pak na vybranou oblast kliknout pravým tlačítkem a dát sloučit. Je také si uvědomit, že slučování není jenom kvůli nástoji změny datumu a může to ovlivnit některé další chování grafu - například při změně polohy hýbete se všemi zaráz. 
