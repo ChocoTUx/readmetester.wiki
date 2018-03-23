@@ -8,7 +8,7 @@ _Výběr konkrétního časového období_
 **Nastavení dynamického časového období**<br>
 ![](https://github.com/ChocoTUx/readmetester/blob/master/doc/datumy_03.JPG)<br><br>
 Daleko zajímavější je možnost nastavení dynamického časového období. Nastavíte pouze časový rozsah a data studio automaticky podle aktuální dne zobrazení grafu dopočítá skutečný datum. Vybírat můžete pouze z předem definovaných rozsahu, jako je (posledních 28 dní, minulý měsíc, minulý rok, aktuální týden, ...). <br>
-Dynamické časové období naleznete na stejném místě nastavení jako statické datumy. V pravém horním rohu rozkliknete nabídku a změníte **Konkrétní data* za vybraný časový rozsah. 
+Dynamické časové období naleznete na stejném místě nastavení jako statické datumy. V pravém horním rohu rozkliknete nabídku a změníte **Konkrétní data** za vybraný časový rozsah. 
 <br><br>
 **Uživatelská volba data**<br>
 ![](https://github.com/ChocoTUx/readmetester/blob/master/doc/datumy_04.JPG)<br><br>
